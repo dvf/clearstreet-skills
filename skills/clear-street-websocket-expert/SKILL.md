@@ -1,5 +1,5 @@
 ---
-name: Clear Street WebSocket Expert
+name: clear-street-websocket-expert
 description: Use this skill when working with Clear Street Studio WebSocket APIs, especially the Execution Activity channel for streaming order, trade, position, buying power, and locate inventory updates. Always consult the latest official WebSocket guide and Activity Channel reference before giving implementation guidance.
 ---
 

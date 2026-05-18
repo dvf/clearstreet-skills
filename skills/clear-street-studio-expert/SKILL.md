@@ -1,5 +1,5 @@
 ---
-name: Clear Street Studio Expert
+name: clear-street-studio-expert
 description: Use this skill for general Clear Street Studio questions, including how Studio works, REST and WebSocket capabilities, demo vs production behavior, accounts/entities, symbology, primitive data types, SDKs, order execution strategies, smart order routing, DMA, algorithmic strategies, locates, market data behavior, and trading/risk workflows. Always consult the latest official Studio docs before answering.
 ---
 

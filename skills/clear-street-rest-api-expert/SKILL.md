@@ -1,5 +1,5 @@
 ---
-name: Clear Street REST API Expert
+name: clear-street-rest-api-expert
 description: Use this skill when working with the Clear Street Studio REST API, including authentication, endpoint discovery, request/response typing, SDK/client generation, integrations, troubleshooting API calls, and answering questions about Clear Street API behavior. Always consult the latest official documentation before giving implementation guidance.
 ---
 
